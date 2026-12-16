@@ -1,4 +1,4 @@
-{% set version = "0.9.10" %}
+{% set version = "0.10.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,14 +7,14 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/anemoi-graphs/anemoi_graphs-{{ version }}.tar.gz
-  sha256: cf1e66d9aed80ee6aed8085f226be24da3719e51b2a534c5b454694966f3f444
+  sha256: d628a4b786e8923324b406ee034d18f20768e0416fd4dd030a4df7741a3e69af
 
 build:
   entry_points:
     - anemoi-graphs = anemoi.graphs.__main__:main
   noarch: python
   script: "{{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation"
-  number: 1
+  number: 0
 
 requirements:
   host:
